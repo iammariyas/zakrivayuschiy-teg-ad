@@ -1,20 +1,22 @@
 /* В этом файле вы импортируете все шрифты для сайта. Один из них вариативный и требует особенной настройки */
 
+/* В этом файле вы импортируете все шрифты для сайта. Один из них вариативный и требует особенной настройки */
 @font-face {
-  font-display: swap;
-  font-family: Inter-Variable;
+  font-family: 'PressStart2P';
   src:
-    local("Inter-Variable"),
-    url(../fonts/Inter-Variable.woff2) format("woff2-variations"),
-    url(../fonts/Inter-Variable.woff2) format("woff2 supports variations");
-  font-weight: 400 785;
+    local('PressStart2P'),
+    url(../fonts/PressStart2P-Regular.woff2) format('woff2'),
+    url(../fonts/PressStart2P-Regular.woff) format('woff');
+  font-weight: var(--main-font-weight);
+  font-display: swap;
 }
 
 @font-face {
   font-display: swap;
-  font-family: "PressStart2P-Regular";
+  font-family: 'Inter';
+  font-weight: 400 785;
   src:
-    local("PressStart2P-Regular"),
-    url(../fonts/PressStart2P-Regular.woff) format("woff");
-  font-weight: 400;
+    local('Inter'),
+    url('../fonts/Inter-Variable.woff2') format('woff2 supports variations'),
+        url('../fonts/Inter-Variable.woff2') format('woff2-variations');
 }
